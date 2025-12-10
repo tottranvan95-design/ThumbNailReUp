@@ -1,0 +1,5 @@
+{
+  "name": "Pic2Title AI",
+  "description": "Extract text from images and generate sensational Japanese YouTube titles automatically using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
